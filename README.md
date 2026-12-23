@@ -173,6 +173,7 @@ A curated list of awesome applications, software, tools, and resources for using
 - [Lobsters - OpenBSD](https://lobste.rs/t/openbsd) - OpenBSD discussions on Lobsters.
 - [Awesome OpenBSD](https://github.com/ligurio/awesome-openbsd) - A curated list of awesome OpenBSD resources.
 - [OpenBSD Journal (Undeadly)](https://undeadly.org/) - News and articles about OpenBSD.
+- [SearchBSD](https://searchbsd.com/categories/desktop-and-applications/openbsd) - Directory of desktop apps and tools that run on OpenBSD.
 
 ## Contributing
 
